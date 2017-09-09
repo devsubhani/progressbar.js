@@ -39,3 +39,4 @@ node_modules
 
 # IDEA editor
 .idea
+config.bat
